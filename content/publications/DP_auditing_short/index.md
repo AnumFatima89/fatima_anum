@@ -1,6 +1,5 @@
 ---
 title: "Empirical Auditing of Edge-Private Graph Generators"
-draft: true
 authors:
 - me
 -  Stratis-Limnios
