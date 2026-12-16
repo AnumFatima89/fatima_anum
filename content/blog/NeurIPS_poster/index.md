@@ -1,6 +1,6 @@
 ---
 title: "Poster at Geometric Distributional Deep Learning Workshop, NeurIPS 2026."
-summary: "I am presenting a poster at Geometric Distributional Deep Learning workshop at NeurIPS 2026 on 13 November, 2026. The work empirically audit edge-private graph generators under differential privacy gurantees."
+summary: "I am presenting a poster at Geometric Distributional Deep Learning workshop at NeurIPS 2026 on 13 December, 2026. The work empirically audit edge-private graph generators under differential privacy gurantees."
 date: 2026-12-13
 
 authors:
